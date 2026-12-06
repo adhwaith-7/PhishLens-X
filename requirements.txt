@@ -1,0 +1,12 @@
+fastapi==0.162.0
+uvicorn==0.54.0
+pydantic==2.14.2
+requests==2.34.2
+urllib3==2.8.0
+tldextract==5.4.0
+rapidfuzz==3.14.6
+idna==3.20
+confusable-homoglyphs==3.3.1
+dnspython==2.9.2
+
+certifi

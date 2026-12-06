@@ -1,0 +1,51 @@
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.panel {
+  background: var(--bg-panel);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+}
+
+.panel-hover {
+  transition: background 160ms ease, border-color 160ms ease;
+}
+
+.panel-hover:hover {
+  background: var(--bg-panel-hover);
+  border-color: var(--border-strong);
+}
+
+.accent-text {
+  color: var(--accent);
+}
+
+.accent-surface {
+  background: var(--accent-soft);
+}
+
+.subtle-border {
+  border-color: var(--border-subtle);
+}
+
+.muted-text {
+  color: var(--text-secondary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
